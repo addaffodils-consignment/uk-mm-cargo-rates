@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A D Daffodils Consignment | UK → Myanmar Cargo Rates</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Comic Neue (Consistent cross-device Comic Sans MS fallback) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        comic: ['"Comic Sans MS"', '"Comic Neue"', 'cursive', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#060608',
+                            900: '#0D0D11',
+                            850: '#131318',
+                            800: '#1A1A22',
+                            700: '#262630',
+                        },
+                        gold: {
+                            300: '#FBE8A6',
+                            400: '#F3D066',
+                            500: '#D4AF37',
+                            600: '#AA8520',
+                        },
+                        platinum: {
+                            100: '#FFFFFF',
+                            200: '#E2E8F0',
+                            300: '#CBD5E1',
+                            400: '#94A3B8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Apply Comic Sans MS / Comic Neue cleanly across the entire page */
+        * {
+            font-family: "Comic Sans MS", "Comic Neue", cursive, sans-serif;
+        }
+
+        body {
+            background-color: #060608;
+            background-image: 
+                radial-gradient(ellipse 70% 42% at 50% 0%, rgba(212, 175, 55, 0.14), transparent),
+                radial-gradient(circle at 12% 40%, rgba(212, 175, 55, 0.05), transparent 38%),
+                radial-gradient(circle at 88% 60%, rgba(243, 208, 102, 0.05), transparent 38%);
+            color: #FFFFFF;
+            overflow-x: hidden;
+            font-size: 16px;
+            line-height: 1.45;
+        }
+
+        /* Subtle Luxury Grid */
+        .luxury-grid {
+            background-size: 60px 60px;
+            background-image: 
+                linear-gradient(to right, rgba(212, 175, 55, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(212, 175, 55, 0.035) 1px, transparent 1px);
+        }
+
+        /* Glowing Silver-White Logo Wordmark matching uploaded image */
+        .logo-wordmark-glow {
+            color: #F8FAFC;
+            text-shadow: 
+                0 0 10px rgba(255, 255, 255, 0.65),
+                0 0 22px rgba(226, 232, 240, 0.45),
+                0 2px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        .logo-submark-glow {
+            color: #E2E8F0;
+            text-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+        }
+
+        /* Metallic Gold Gradient Text */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FBE8A6 0%, #D4AF37 50%, #F3D066 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Luxury Gold-Bordered Card */
+        .gold-card-border {
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 16px 36px -14px rgba(0, 0, 0, 0.85), inset 0 1px 0 0 rgba(251, 232, 166, 0.12);
+        }
+
+        .gold-card-border:hover {
+            border-color: rgba(243, 208, 102, 0.8);
+            box-shadow: 0 22px 44px -12px rgba(212, 175, 55, 0.2), inset 0 1px 0 0 rgba(251, 232, 166, 0.25);
+            transform: translateY(-4px);
+        }
+
+        .cargo-card {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+                        border-color 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        /* Entrance Animations */
+        @keyframes fadeUpLuxury {
+            0% {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-luxury-enter {
+            animation: fadeUpLuxury 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+        }
+
+        .delay-100 { animation-delay: 80ms; }
+        .delay-200 { animation-delay: 160ms; }
+        .delay-300 { animation-delay: 240ms; }
+        .delay-400 { animation-delay: 320ms; }
+
+        /* Flanking Parcel Box Gentle Float */
+        @keyframes parcelFloatLeft {
+            0%, 100% { transform: translateY(0px) rotate(-1deg); }
+            50% { transform: translateY(-9px) rotate(1deg); }
+        }
+
+        @keyframes parcelFloatRight {
+            0%, 100% { transform: translateY(0px) rotate(1deg); }
+            50% { transform: translateY(-10px) rotate(-1deg); }
+        }
+
+        .parcel-float-left {
+            animation: parcelFloatLeft 5.5s ease-in-out infinite;
+        }
+
+        .parcel-float-right {
+            animation: parcelFloatRight 6s ease-in-out infinite;
+        }
+
+        .parcel-box-interactive {
+            transition: transform 0.25s ease, filter 0.25s ease;
+        }
+
+        .parcel-box-interactive:hover {
+            transform: scale(1.06) translateY(-3px);
+            filter: drop-shadow(0 10px 20px rgba(212, 175, 55, 0.3));
+        }
+
+        /* Flight Corridor Dash */
+        @keyframes routeFlow {
+            to { stroke-dashoffset: -24; }
+        }
+
+        .route-dash {
+            stroke-dasharray: 6 6;
+            animation: routeFlow 1.3s linear infinite;
+        }
+
+        /* Gold Range Slider */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #FBE8A6, #D4AF37);
+            cursor: pointer;
+            margin-top: -8px;
+            box-shadow: 0 0 12px rgba(212, 175, 55, 0.65);
+            border: 2px solid #0D0D11;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #262630;
+            border-radius: 999px;
+            border: 1px solid rgba(212, 175, 55, 0.45);
+        }
+
+        .filter-hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body class="luxury-grid min-h-screen antialiased selection:bg-gold-500/30 selection:text-gold-300 relative">
+
+    <!-- Top Champagne Gold Accent Line -->
+    <div class="h-1 w-full bg-gradient-to-r from-obsidian-950 via-gold-400 to-obsidian-950"></div>
+
+    <!-- ===================================================================== -->
+    <!-- FLANKING LUXURY PARCEL BOXES (ONLY ON WIDE 2XL SCREENS SO ZERO CROWD) -->
+    <!-- ===================================================================== -->
+    
+    <!-- Left Side Parcel Boxes -->
+    <aside aria-hidden="true" class="hidden 2xl:flex flex-col justify-between fixed left-6 top-28 bottom-16 w-40 pointer-events-none z-10 select-none">
+        <!-- Top Left Stacked Parcels -->
+        <div class="parcel-float-left pointer-events-auto parcel-box-interactive cursor-pointer" onclick="highlightService('air')" title="Air Freight Parcels">
+            <svg viewBox="0 0 180 185" class="w-full h-auto drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="boxGoldRibbonL" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#AA8520"/>
+                        <stop offset="50%" stop-color="#FBE8A6"/>
+                        <stop offset="100%" stop-color="#D4AF37"/>
+                    </linearGradient>
+                </defs>
+                <!-- Bottom Box -->
+                <polygon points="90,78 158,110 90,142 22,110" fill="#1F1D18" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="22,110 90,142 90,182 22,150" fill="#111115" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="158,110 90,142 90,182 158,150" fill="#19181F" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="56,94 124,126 114,131 46,99" fill="url(#boxGoldRibbonL)"/>
+                <polygon points="114,131 124,126 124,146 114,151" fill="url(#boxGoldRibbonL)"/>
+                <!-- Top Box -->
+                <polygon points="90,18 140,42 90,66 40,42" fill="#25221B" stroke="#F3D066" stroke-width="1.8"/>
+                <polygon points="40,42 90,66 90,98 40,74" fill="#131318" stroke="#F3D066" stroke-width="1.8"/>
+                <polygon points="140,42 90,66 90,98 140,74" fill="#1D1C24" stroke="#F3D066" stroke-width="1.8"/>
+                <polygon points="65,30 115,54 107,58 57,34" fill="url(#boxGoldRibbonL)"/>
+                <polygon points="107,58 115,54 115,72 107,76" fill="url(#boxGoldRibbonL)"/>
+            </svg>
+            <div class="text-center -mt-1">
+                <span class="inline-block px-3 py-0.5 rounded-full bg-obsidian-850 border border-gold-500/40 text-xs font-bold text-gold-300 whitespace-nowrap">
+                    Air Parcels
+                </span>
+            </div>
+        </div>
+
+        <!-- Bottom Left Ocean Crate -->
+        <div class="parcel-float-right pointer-events-auto parcel-box-interactive cursor-pointer" onclick="highlightService('sea')" title="Sea Cargo Boxes">
+            <svg viewBox="0 0 180 160" class="w-full h-auto drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="90,22 156,54 90,86 24,54" fill="#221F1A" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="24,54 90,86 90,142 24,110" fill="#111115" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="156,54 90,86 90,142 156,110" fill="#1A1920" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="55,38 125,70 117,74 47,42" fill="#D4AF37"/>
+                <polygon points="125,38 55,70 63,74 133,42" fill="#F3D066"/>
+            </svg>
+            <div class="text-center -mt-1">
+                <span class="inline-block px-3 py-0.5 rounded-full bg-obsidian-850 border border-gold-500/40 text-xs font-bold text-gold-300 whitespace-nowrap">
+                    Sea Cargo £7/kg
+                </span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Right Side Parcel Boxes (Stamp Completely Removed) -->
+    <aside aria-hidden="true" class="hidden 2xl:flex flex-col justify-between fixed right-6 top-28 bottom-16 w-40 pointer-events-none z-10 select-none">
+        <!-- Top Right Express Parcel -->
+        <div class="parcel-float-right pointer-events-auto parcel-box-interactive cursor-pointer" onclick="highlightService('air')" title="Priority Air Box">
+            <svg viewBox="0 0 180 160" class="w-full h-auto drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="90,20 154,50 90,80 26,50" fill="#242119" stroke="#F3D066" stroke-width="1.8"/>
+                <polygon points="26,50 90,80 90,136 26,106" fill="#121216" stroke="#F3D066" stroke-width="1.8"/>
+                <polygon points="154,50 90,80 90,136 154,106" fill="#1B1A22" stroke="#F3D066" stroke-width="1.8"/>
+                <polygon points="58,35 122,65 113,70 49,40" fill="#F3D066"/>
+                <polygon points="113,70 122,65 122,88 113,93" fill="#F3D066"/>
+            </svg>
+            <div class="text-center -mt-1">
+                <span class="inline-block px-3 py-0.5 rounded-full bg-obsidian-850 border border-gold-500/40 text-xs font-bold text-gold-300 whitespace-nowrap">
+                    Direct Express
+                </span>
+            </div>
+        </div>
+
+        <!-- Bottom Right Stacked Parcels -->
+        <div class="parcel-float-left pointer-events-auto parcel-box-interactive cursor-pointer" onclick="highlightService('air')" title="Consignment Boxes">
+            <svg viewBox="0 0 180 185" class="w-full h-auto drop-shadow-2xl" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="90,74 156,105 90,136 24,105" fill="#1E1C18" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="24,105 90,136 90,174 24,143" fill="#111115" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="156,105 90,136 90,174 156,143" fill="#19181E" stroke="#D4AF37" stroke-width="1.8"/>
+                <polygon points="122,89 56,120 66,125 132,94" fill="#D4AF37"/>
+                <polygon points="56,120 66,125 66,146 56,141" fill="#D4AF37"/>
+                <polygon points="90,16 138,39 90,62 42,39" fill="#25221B" stroke="#FBE8A6" stroke-width="1.8"/>
+                <polygon points="42,39 90,62 90,92 42,69" fill="#141418" stroke="#FBE8A6" stroke-width="1.8"/>
+                <polygon points="138,39 90,62 90,92 138,69" fill="#1D1C23" stroke="#FBE8A6" stroke-width="1.8"/>
+                <polygon points="66,27 114,50 106,54 58,31" fill="#F3D066"/>
+            </svg>
+            <div class="text-center -mt-1">
+                <span class="inline-block px-3 py-0.5 rounded-full bg-obsidian-850 border border-gold-500/40 text-xs font-bold text-gold-300 whitespace-nowrap">
+                    UK → Myanmar
+                </span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ===================================================================== -->
+    <!-- MAIN CONTAINER (GENEROUS WIDTH SO ALL LABELS STAY NEATLY ON 1 LINE)   -->
+    <!-- ===================================================================== -->
+    <div class="max-w-[1180px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 relative z-20">
+
+        <!-- CLEAN BRAND HEADER: EXACT LOGO FROM IMG_6741.JPEG + MAIN ROUTE TITLE -->
+        <header class="text-center mb-9 animate-luxury-enter">
+
+            <!-- High-Precision Vector Emblem Matching IMG_6741.jpeg -->
+            <div class="flex flex-col items-center justify-center mb-5">
+                <div class="w-48 sm:w-56 h-32 sm:h-36 flex items-center justify-center">
+                    <svg viewBox="0 0 280 185" class="w-full h-full drop-shadow-[0_0_24px_rgba(243,208,102,0.3)]" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AD DAFFODILS CONSIGNMENT Logo">
+                        <defs>
+                            <!-- Warm Gold-to-Amber Gradient for Upper Hemisphere -->
+                            <linearGradient id="goldDomeGrad" x1="22%" y1="12%" x2="86%" y2="85%">
+                                <stop offset="0%" stop-color="#FFE99A"/>
+                                <stop offset="45%" stop-color="#E6B638"/>
+                                <stop offset="85%" stop-color="#C28C1A"/>
+                                <stop offset="100%" stop-color="#8C620B"/>
+                            </linearGradient>
+                            <!-- Gold Upper Arrowhead & Dashed Track Gradient -->
+                            <linearGradient id="goldTrackGrad" x1="0%" y1="65%" x2="100%" y2="20%">
+                                <stop offset="0%" stop-color="#C79220"/>
+                                <stop offset="55%" stop-color="#FCE797"/>
+                                <stop offset="100%" stop-color="#E2B236"/>
+                            </linearGradient>
+                            <!-- Silver-White Wireframe & Streak Gradient -->
+                            <linearGradient id="silverGridGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF"/>
+                                <stop offset="65%" stop-color="#E2E8F0"/>
+                                <stop offset="100%" stop-color="#94A3B8"/>
+                            </linearGradient>
+                            <!-- Clipping Paths Along the Sweeping Runway Arc -->
+                            <clipPath id="topGoldHalf">
+                                <path d="M 62 114 C 112 105, 166 82, 212 46 L 212 8 L 62 8 Z"/>
+                            </clipPath>
+                            <clipPath id="bottomWireHalf">
+                                <path d="M 62 121 C 112 112, 166 89, 212 53 L 212 178 L 62 178 Z"/>
+                            </clipPath>
+                        </defs>
+
+                        <!-- 1. Three Angled Silver-White Motion Streaks Beneath Lower-Left Tail -->
+                        <line x1="36" y1="157" x2="88" y2="133" stroke="url(#silverGridGrad)" stroke-width="3.4" stroke-linecap="round"/>
+                        <line x1="53" y1="165" x2="99" y2="143" stroke="url(#silverGridGrad)" stroke-width="2.7" stroke-linecap="round"/>
+                        <line x1="72" y1="169" x2="109" y2="151" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round"/>
+
+                        <!-- 2. Silver-White Wireframe Lower Hemisphere with Curved Latitude & Longitude Lines -->
+                        <g clip-path="url(#bottomWireHalf)">
+                            <circle cx="140" cy="95" r="56" stroke="url(#silverGridGrad)" stroke-width="3.2" fill="#060608"/>
+                            <!-- Longitude Arcs -->
+                            <ellipse cx="140" cy="95" rx="22" ry="56" stroke="url(#silverGridGrad)" stroke-width="2.2"/>
+                            <ellipse cx="140" cy="95" rx="43" ry="56" stroke="url(#silverGridGrad)" stroke-width="1.8"/>
+                            <!-- Latitude Curves -->
+                            <path d="M 86 111 Q 140 132 194 111" stroke="url(#silverGridGrad)" stroke-width="2.2" fill="none"/>
+                            <path d="M 97 133 Q 140 148 183 133" stroke="url(#silverGridGrad)" stroke-width="2" fill="none"/>
+                        </g>
+
+                        <!-- 3. Warm Gold-to-Amber Upper Hemisphere with Dark/Black Landmass Silhouettes -->
+                        <g clip-path="url(#topGoldHalf)">
+                            <circle cx="140" cy="95" r="56" fill="url(#goldDomeGrad)"/>
+                            <!-- Dark Landmass Silhouettes Inside Upper Gold Hemisphere -->
+                            <path d="M 105 73 C 109 64, 120 63, 127 68 C 132 72, 134 64, 142 61 C 150 57, 164 60, 169 67 C 173 72, 166 79, 158 78 C 150 77, 145 83, 139 85 C 132 87, 124 92, 116 90 C 108 88, 102 80, 105 73 Z" fill="#060608"/>
+                            <path d="M 134 51 C 141 48, 150 50, 152 55 C 153 59, 143 60, 137 58 C 133 56, 132 53, 134 51 Z" fill="#060608"/>
+                            <path d="M 164 79 C 171 77, 178 81, 176 86 C 174 90, 165 88, 162 84 C 161 81, 162 79, 164 79 Z" fill="#060608"/>
+                            <path d="M 121 57 C 125 55, 129 57, 128 60 C 127 63, 122 62, 120 60 Z" fill="#060608"/>
+                        </g>
+
+                        <!-- 4. Sweeping Dark Road/Runway Band with White Dashed Center Line & Silver-White Border -->
+                        <path d="M 76 84 C 45 101, 47 129, 82 131 C 123 134, 179 104, 219 62" stroke="#F8FAFC" stroke-width="13.5" stroke-linecap="round"/>
+                        <path d="M 76 84 C 48 101, 50 126, 82 128 C 123 131, 177 102, 217 62" stroke="#08080B" stroke-width="8.5" stroke-linecap="round"/>
+                        <path d="M 74 88 C 51 103, 53 123, 83 125 C 123 128, 175 100, 214 63" stroke="#F8FAFC" stroke-width="2.6" stroke-dasharray="10 7" stroke-linecap="round"/>
+
+                        <!-- 5. Sharp Pointed Arrow Tip at Upper-Right: Gold Upper Facet & Silver-White Lower Facet -->
+                        <polygon points="240,46 204,54 216,64" fill="url(#goldTrackGrad)" stroke="#F8FAFC" stroke-width="1.2" stroke-linejoin="round"/>
+                        <polygon points="240,46 216,64 224,76" fill="url(#silverGridGrad)" stroke="#F8FAFC" stroke-width="1.2" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+        <!-- CLEAN BRAND HEADER: TITLE ONLY + MAIN ROUTE TITLE -->
+        <header class="text-center mb-9 animate-luxury-enter">
+
+            <!-- Clean Title Only (Globe Emblem Removed) -->
+            <div class="flex flex-col items-center justify-center mb-5">
+                <h1 class="text-3xl sm:text-5xl font-bold tracking-wider logo-wordmark-glow whitespace-nowrap leading-tight">
+                    A D Daffodils Consignment
+                </h1>
+            </div>
+
+            <!-- Clean Route Title Badge (Evergreen, No Expiry) -->
+            <div class="inline-flex items-center justify-center gap-3 px-6 py-2 rounded-full bg-obsidian-850 border border-gold-500/45 text-sm sm:text-base font-bold tracking-wide uppercase shadow-lg whitespace-nowrap">
+                <span class="text-platinum-100">🇬🇧 UK</span>
+                <svg class="w-10 h-3.5 text-gold-400 shrink-0" viewBox="0 0 40 12" fill="none">
+                    <line x1="0" y1="6" x2="33" y2="6" stroke="currentColor" stroke-width="2.5" class="route-dash"/>
+                    <path d="M32 2L38 6L32 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="text-gold-300">🇲🇲 MYANMAR CARGO RATES</span>
+            </div>
+        </header>
+
+        <!-- FILTER TABS & LIVE RATE CALCULATOR TOGGLE (ALL SINGLE-LINE) -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-8 animate-luxury-enter delay-100">
+            <!-- Category Filter Tabs -->
+            <div role="tablist" aria-label="Cargo Mode Filter" class="inline-flex p-1.5 rounded-2xl bg-obsidian-850 border border-gold-500/35 shadow-lg w-full sm:w-auto justify-center gap-1.5">
+                <button onclick="filterServices('all')" id="tab-all" class="filter-tab active px-5 py-2 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 bg-gradient-to-r from-gold-500 to-gold-400 text-obsidian-950 shadow-md cursor-pointer whitespace-nowrap">
+                    All Services (3)
+                </button>
+                <button onclick="filterServices('air')" id="tab-air" class="filter-tab px-5 py-2 rounded-xl text-sm sm:text-base font-bold text-platinum-200 hover:text-gold-300 hover:bg-obsidian-800 transition-all duration-200 cursor-pointer whitespace-nowrap">
+                    ✈️ Air Freight (2)
+                </button>
+                <button onclick="filterServices('sea')" id="tab-sea" class="filter-tab px-5 py-2 rounded-xl text-sm sm:text-base font-bold text-platinum-200 hover:text-gold-300 hover:bg-obsidian-800 transition-all duration-200 cursor-pointer whitespace-nowrap">
+                    🚢 Sea Cargo (1)
+                </button>
+            </div>
+
+            <!-- Interactive Rate Calculator Toggle -->
+            <button onclick="toggleCalculator()" id="calc-toggle-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-2xl bg-obsidian-850 hover:bg-obsidian-800 text-gold-300 text-sm sm:text-base font-bold transition-all shadow-lg cursor-pointer border border-gold-500/50 whitespace-nowrap">
+                <span>🧮 Rate Calculator</span>
+            </button>
+        </div>
+
+        <!-- LIVE CHARGEABLE WEIGHT ESTIMATOR -->
+        <section id="estimator-panel" class="mb-9 rounded-3xl bg-obsidian-900/95 gold-card-border p-6 sm:p-7 transition-all duration-300 animate-luxury-enter delay-100">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <!-- Left: Weight Input & Slider -->
+                <div class="flex-1">
+                    <div class="flex items-center justify-between mb-2">
+                        <label for="weight-input" class="text-base font-bold uppercase tracking-wide text-gold-300 whitespace-nowrap">
+                            📦 Parcel Weight
+                        </label>
+                        <div class="flex items-center gap-2 bg-obsidian-950 border border-gold-500/60 rounded-xl px-3.5 py-1">
+                            <input type="number" id="weight-input" min="1" max="500" value="10" oninput="syncWeightFromInput(this.value)" class="w-16 bg-transparent text-right font-bold text-platinum-100 text-lg focus:outline-none">
+                            <span class="text-sm font-bold text-gold-400">KG</span>
+                        </div>
+                    </div>
+                    
+                    <input type="range" id="weight-slider" min="1" max="150" value="10" oninput="syncWeightFromSlider(this.value)" class="w-full my-3" aria-label="Parcel weight in kilograms">
+                    
+                    <div class="flex justify-between text-xs font-bold text-platinum-400">
+                        <span>1 kg</span>
+                        <span>50 kg</span>
+                        <span>100 kg</span>
+                        <span>150+ kg</span>
+                    </div>
+                </div>
+
+                <!-- Right: Live Tariff Boxes (Single-Line Labels) -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:w-[62%]">
+                    <!-- Direct Air Box -->
+                    <div class="rounded-2xl bg-obsidian-850 border border-gold-500/35 p-4 flex flex-col justify-between">
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="text-xs font-bold uppercase text-gold-300 whitespace-nowrap">Direct Air</span>
+                            <span class="text-xs px-2 py-0.5 rounded-full bg-gold-500/20 text-gold-300 font-bold whitespace-nowrap">3–7 Days</span>
+                        </div>
+                        <div class="text-lg font-bold text-platinum-100 whitespace-nowrap">Standard Rate</div>
+                        <div class="text-xs text-platinum-300 mt-1 whitespace-nowrap">Partial Insurance</div>
+                    </div>
+
+                    <!-- Transit Air Box (£11/kg) -->
+                    <div class="rounded-2xl bg-obsidian-850 border border-platinum-300/35 p-4 flex flex-col justify-between">
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="text-xs font-bold uppercase text-platinum-200 whitespace-nowrap">Transit Air</span>
+                            <span class="text-xs px-2 py-0.5 rounded-full bg-platinum-200/15 text-platinum-100 font-bold whitespace-nowrap">£11 / kg</span>
+                        </div>
+                        <div id="est-transit-air" class="text-xl font-bold text-platinum-100 whitespace-nowrap">£110.00</div>
+                        <div class="text-xs text-platinum-300 mt-1 whitespace-nowrap">2–4 Weeks</div>
+                    </div>
+
+                    <!-- Sea Cargo Box (£7/kg) -->
+                    <div class="rounded-2xl bg-obsidian-850 border border-gold-400/60 p-4 flex flex-col justify-between">
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="text-xs font-bold uppercase text-gold-400 whitespace-nowrap">Sea Cargo</span>
+                            <span class="text-xs px-2 py-0.5 rounded-full bg-gold-500 text-obsidian-950 font-bold whitespace-nowrap">£7 / kg</span>
+                        </div>
+                        <div id="est-sea-cargo" class="text-xl font-bold text-gold-300 whitespace-nowrap">£70.00</div>
+                        <div class="text-xs text-platinum-300 mt-1 whitespace-nowrap">~2 Months</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THREE LUXURY TIER CARDS (NEAT SINGLE-LINE CONTENT) -->
+        <section id="cards-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+
+            <!-- TIER 1: Direct Air Freight -->
+            <article data-category="air" class="service-card cargo-card animate-luxury-enter delay-100 relative rounded-3xl bg-obsidian-900 gold-card-border p-6 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-gold-600 via-gold-300 to-gold-600"></div>
+
+                <div>
+                    <!-- Category & Badge -->
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <span class="text-sm font-bold uppercase text-gold-300 whitespace-nowrap">
+                            ✈️ Air Freight
+                        </span>
+                        <span class="px-3 py-0.5 rounded-full text-xs font-bold uppercase bg-gradient-to-r from-gold-500 to-gold-300 text-obsidian-950 whitespace-nowrap">
+                            Direct Air
+                        </span>
+                    </div>
+
+                    <h2 class="text-2xl font-bold text-platinum-100 mb-4 whitespace-nowrap">Direct Air Freight</h2>
+
+                    <!-- Tariff Box -->
+                    <div class="rounded-2xl bg-obsidian-950 border border-gold-500/40 p-4 mb-5">
+                        <div class="text-xs font-bold uppercase text-gold-400 mb-0.5 whitespace-nowrap">Standard Tariff</div>
+                        <div class="text-2xl font-bold gold-gradient-text whitespace-nowrap">Unchanged</div>
+                    </div>
+
+                    <!-- Single-Line Bullet Points -->
+                    <ul class="space-y-3.5 text-base mb-5">
+                        <li class="flex items-center gap-3 whitespace-nowrap">
+                            <span class="w-7 h-7 rounded-lg bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-sm shrink-0">⏱️</span>
+                            <span class="font-bold text-platinum-100">3–7 Business Days <span class="text-xs font-normal text-platinum-400">post-departure</span></span>
+                        </li>
+                        <li class="flex items-center gap-3 whitespace-nowrap">
+                            <span class="w-7 h-7 rounded-lg bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-sm shrink-0">🛡️</span>
+                            <span class="font-bold text-platinum-200">Baseline Cargo Liability Coverage</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Single-Line Advisory Footer -->
+                <div class="rounded-2xl bg-obsidian-850 border border-gold-500/25 px-4 py-3 flex items-center gap-2.5">
+                    <span class="text-base shrink-0">✨</span>
+                    <p class="text-sm font-bold text-gold-300 whitespace-nowrap">
+                        Fast direct route with coverage.
+                    </p>
+                </div>
+            </article>
+
+            <!-- TIER 2: Transit Air Freight -->
+            <article data-category="air" class="service-card cargo-card animate-luxury-enter delay-200 relative rounded-3xl bg-obsidian-900 gold-card-border p-6 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-platinum-400 via-platinum-100 to-platinum-400"></div>
+
+                <div>
+                    <!-- Category & Badge -->
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <span class="text-sm font-bold uppercase text-platinum-200 whitespace-nowrap">
+                            ✈️ Air Freight
+                        </span>
+                        <span class="px-3 py-0.5 rounded-full text-xs font-bold uppercase bg-platinum-200 text-obsidian-950 whitespace-nowrap">
+                            Bulk Air
+                        </span>
+                    </div>
+
+                    <h2 class="text-2xl font-bold text-platinum-100 mb-4 whitespace-nowrap">Transit Air Freight</h2>
+
+                    <!-- Tariff Box -->
+                    <div class="rounded-2xl bg-obsidian-950 border border-platinum-300/35 p-4 mb-5">
+                        <div class="text-xs font-bold uppercase text-platinum-300 mb-0.5 whitespace-nowrap">Chargeable Tariff</div>
+                        <div class="flex items-baseline gap-1.5 whitespace-nowrap">
+                            <span class="text-3xl font-bold text-platinum-100">£11.00</span>
+                            <span class="text-base font-bold text-gold-400">/ kg</span>
+                        </div>
+                    </div>
+
+                    <!-- Single-Line Bullet Points -->
+                    <ul class="space-y-3.5 text-base mb-5">
+                        <li class="flex items-center gap-3 whitespace-nowrap">
+                            <span class="w-7 h-7 rounded-lg bg-platinum-200/10 border border-platinum-300/35 flex items-center justify-center text-sm shrink-0">⏱️</span>
+                            <span class="font-bold text-platinum-100">2–4 Weeks <span class="text-xs font-normal text-platinum-400">post-departure</span></span>
+                        </li>
+                        <li class="flex items-center gap-3 whitespace-nowrap">
+                            <span class="w-7 h-7 rounded-lg bg-platinum-200/10 border border-platinum-300/35 flex items-center justify-center text-sm shrink-0">✅</span>
+                            <span class="font-bold text-platinum-200">Multivitamins & Electronics OK</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Single-Line Advisory Footer -->
+                <div class="rounded-2xl bg-obsidian-850 border border-platinum-300/20 px-4 py-3 flex items-center gap-2.5">
+                    <span class="text-base shrink-0">📦</span>
+                    <p class="text-sm font-bold text-platinum-100 whitespace-nowrap">
+                        Bulk items welcome.
+                    </p>
+                </div>
+            </article>
+
+            <!-- TIER 3: Ocean Freight (LCL) (£7.00 / kg) -->
+            <article data-category="sea" class="service-card cargo-card animate-luxury-enter delay-300 relative rounded-3xl bg-obsidian-900 gold-card-border p-6 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-amber-600 via-gold-400 to-amber-600"></div>
+
+                <div>
+                    <!-- Category & Badge -->
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <span class="text-sm font-bold uppercase text-gold-400 whitespace-nowrap">
+                            🚢 Sea Cargo
+                        </span>
+                        <span class="px-3 py-0.5 rounded-full text-xs font-bold uppercase bg-amber-500/20 text-gold-300 border border-gold-400/50 whitespace-nowrap">
+                            Ocean LCL
+                        </span>
+                    </div>
+
+                    <h2 class="text-2xl font-bold text-platinum-100 mb-4 whitespace-nowrap">Ocean Freight (LCL)</h2>
+
+                    <!-- Tariff Box (£7.00 / kg) -->
+                    <div class="rounded-2xl bg-obsidian-950 border border-gold-400/50 p-4 mb-5">
+                        <div class="text-xs font-bold uppercase text-gold-400 mb-0.5 whitespace-nowrap">Chargeable Tariff</div>
+                        <div class="flex items-baseline gap-1.5 whitespace-nowrap">
+                            <span class="text-3xl font-bold gold-gradient-text">£7.00</span>
+                            <span class="text-base font-bold text-platinum-200">/ kg</span>
+                        </div>
+                    </div>
+
+                    <!-- Single-Line Bullet Points -->
+                    <ul class="space-y-3.5 text-base mb-5">
+                        <li class="flex items-center gap-3 whitespace-nowrap">
+                            <span class="w-7 h-7 rounded-lg bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-sm shrink-0">⏱️</span>
+                            <span class="font-bold text-platinum-100">~2 Months <span class="text-xs font-normal text-platinum-400">post-vessel departure</span></span>
+                        </li>
+                        <li class="flex items-center gap-3 whitespace-nowrap">
+                            <span class="w-7 h-7 rounded-lg bg-gold-500/15 border border-gold-500/40 flex items-center justify-center text-sm shrink-0">✅</span>
+                            <span class="font-bold text-platinum-200">Perfume, Spray, Vitamins & Electronics</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Single-Line Advisory Footer -->
+                <div class="rounded-2xl bg-obsidian-850 border border-gold-500/25 px-4 py-3 flex items-center gap-2.5">
+                    <span class="text-base shrink-0">🏠</span>
+                    <p class="text-sm font-bold text-gold-300 whitespace-nowrap">
+                        Household & all items welcome.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- NEAT SINGLE-LINE TARIFF COMPARISON MATRIX TABLE -->
+        <section class="animate-luxury-enter delay-400 rounded-3xl bg-obsidian-900 gold-card-border overflow-hidden">
+            <div class="px-6 py-4 border-b border-gold-500/25 flex items-center justify-between gap-4 bg-obsidian-850">
+                <div class="flex items-center gap-2.5 whitespace-nowrap">
+                    <span class="w-2.5 h-2.5 rounded-full bg-gold-400 shadow-[0_0_8px_#F3D066]"></span>
+                    <h3 class="text-lg sm:text-xl font-bold text-platinum-100 uppercase tracking-wide">
+                        Tariff Comparison Matrix
+                    </h3>
+                </div>
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-gold-400 whitespace-nowrap">
+                    AD DAFFODILS CONSIGNMENT
+                </span>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-gold-500/25 text-xs sm:text-sm font-bold uppercase tracking-wider text-gold-300 bg-obsidian-950/80 whitespace-nowrap">
+                            <th class="py-4 px-5 text-left">Service Tier</th>
+                            <th class="py-4 px-5 text-center">Transit Time</th>
+                            <th class="py-4 px-5 text-center">Rate</th>
+                            <th class="py-4 px-5 text-left">Accepted Items & Coverage</th>
+                            <th class="py-4 px-5 text-right">Best For</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gold-500/15 text-sm sm:text-base whitespace-nowrap">
+                        <!-- Row 1: Direct Air -->
+                        <tr data-category="air" class="service-row hover:bg-gold-500/[0.06] transition-colors">
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-left">
+                                ✈️ Direct Air Freight
+                            </td>
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-center">
+                                3–7 business days post-departure
+                            </td>
+                            <td class="py-4 px-5 font-bold text-gold-300 text-center">
+                                Standard tariff unchanged
+                            </td>
+                            <td class="py-4 px-5 text-platinum-200 text-left">
+                                Baseline cargo liability coverage
+                            </td>
+                            <td class="py-4 px-5 font-bold text-gold-300 text-right">
+                                Urgent consignments
+                            </td>
+                        </tr>
+
+                        <!-- Row 2: Transit Air -->
+                        <tr data-category="air" class="service-row hover:bg-platinum-200/[0.05] transition-colors">
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-left">
+                                ✈️ Transit Air Freight
+                            </td>
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-center">
+                                2–4 weeks post-departure
+                            </td>
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-center">
+                                £11.00 <span class="text-xs text-gold-400">/ kg</span>
+                            </td>
+                            <td class="py-4 px-5 text-platinum-200 text-left">
+                                Multivitamins & electronics welcome
+                            </td>
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-right">
+                                Bulk items
+                            </td>
+                        </tr>
+
+                        <!-- Row 3: Ocean Freight (LCL) (£7.00/kg) -->
+                        <tr data-category="sea" class="service-row hover:bg-gold-500/[0.08] transition-colors">
+                            <td class="py-4 px-5 font-bold text-gold-300 text-left">
+                                🚢 Ocean Freight (LCL)
+                            </td>
+                            <td class="py-4 px-5 font-bold text-platinum-100 text-center">
+                                ~2 months post-vessel departure
+                            </td>
+                            <td class="py-4 px-5 font-bold text-gold-400 text-center">
+                                £7.00 <span class="text-xs text-platinum-200">/ kg</span>
+                            </td>
+                            <td class="py-4 px-5 text-platinum-200 text-left">
+                                Perfume, spray, multivitamins & electronics
+                            </td>
+                            <td class="py-4 px-5 font-bold text-gold-300 text-right">
+                                Household & all items
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Clean Single-Line Footer -->
+        <footer class="mt-8 pt-5 border-t border-gold-500/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-platinum-400">
+            <div class="font-bold text-gold-400 uppercase tracking-wider whitespace-nowrap">
+                AD DAFFODILS CONSIGNMENT
+            </div>
+            <div class="text-platinum-300 whitespace-nowrap">
+                Charged by actual or volumetric weight (whichever is greater).
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Bottom Champagne Gold Accent Line -->
+    <div class="h-1 w-full bg-gradient-to-r from-obsidian-950 via-gold-400 to-obsidian-950 mt-6"></div>
+
+    <script>
+        // Filter Service Cards & Matrix Table Rows
+        function filterServices(category) {
+            const tabs = document.querySelectorAll('.filter-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-gradient-to-r', 'from-gold-500', 'to-gold-400', 'text-obsidian-950', 'shadow-md');
+                tab.classList.add('text-platinum-200');
+            });
+
+            const activeTab = document.getElementById(`tab-${category}`);
+            activeTab.classList.remove('text-platinum-200');
+            activeTab.classList.add('bg-gradient-to-r', 'from-gold-500', 'to-gold-400', 'text-obsidian-950', 'shadow-md');
+
+            const cards = document.querySelectorAll('.service-card');
+            let visibleIndex = 0;
+            cards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all' || cardCat === category) {
+                    card.classList.remove('filter-hidden');
+                    card.style.animation = 'none';
+                    card.offsetHeight;
+                    card.style.animation = `fadeUpLuxury 0.4s cubic-bezier(0.16, 1, 0.3, 1) ${visibleIndex * 75}ms forwards`;
+                    visibleIndex++;
+                } else {
+                    card.classList.add('filter-hidden');
+                }
+            });
+
+            const rows = document.querySelectorAll('.service-row');
+            rows.forEach(row => {
+                const rowCat = row.getAttribute('data-category');
+                if (category === 'all' || rowCat === category) {
+                    row.classList.remove('filter-hidden');
+                } else {
+                    row.classList.add('filter-hidden');
+                }
+            });
+        }
+
+        // Interactive click from side parcel boxes
+        function highlightService(category) {
+            filterServices(category);
+            const grid = document.getElementById('cards-grid');
+            if (grid) {
+                grid.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+
+        // Toggle Estimator Panel
+        function toggleCalculator() {
+            const panel = document.getElementById('estimator-panel');
+            panel.classList.toggle('hidden');
+        }
+
+        // Real-time Tariff Calculator (£11/kg Transit Air, £7/kg Sea Cargo)
+        function updateEstimates(weight) {
+            const validWeight = Math.max(0, parseFloat(weight) || 0);
+            const transitAirTotal = (validWeight * 11.00).toLocaleString('en-GB', {
+                style: 'currency',
+                currency: 'GBP',
+                minimumFractionDigits: 2
+            });
+            const seaCargoTotal = (validWeight * 7.00).toLocaleString('en-GB', {
+                style: 'currency',
+                currency: 'GBP',
+                minimumFractionDigits: 2
+            });
+
+            document.getElementById('est-transit-air').textContent = transitAirTotal;
+            document.getElementById('est-sea-cargo').textContent = seaCargoTotal;
+        }
+
+        function syncWeightFromSlider(val) {
+            document.getElementById('weight-input').value = val;
+            updateEstimates(val);
+        }
+
+        function syncWeightFromInput(val) {
+            const slider = document.getElementById('weight-slider');
+            const num = parseFloat(val) || 0;
+            slider.value = Math.min(150, Math.max(1, num));
+            updateEstimates(num);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            updateEstimates(10);
+        });
+    </script>
+</body>
+</html>
